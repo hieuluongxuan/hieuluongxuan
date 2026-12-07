@@ -82,6 +82,7 @@
 </p>
 
 ### 📫 Connect with me
+- 🏢 Company: **HIMITEK TECHNOLOGY COMPANY LIMITED** — [himitravel.com](https://himitravel.com)
 - 👨💻 Check out my latest articles and projects at [hieuluong.com](https://hieuluong.com/)
 - 💬 Ask me about **Cloud Architecture, Cybersecurity, or AI Agents**
 - 📧 How to reach me: **[hieuattt@gmail.com](mailto:hieuattt@gmail.com)**
